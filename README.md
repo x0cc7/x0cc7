@@ -10,7 +10,7 @@
 <h1 align="center">hey! i'm C. C., a software engineer 👋</h1>
 <br>
 <p align="center">
-i build things with rust and typescript, usually small tools or services. sometimes i get curious about how something works and end up spending way too much time taking it apart.<br><br>when i'm not doing that, i'm probably playing something, watching anime or hanging around in some online community. lately that's been games like arma, war thunder, farming simulator and ets2.<br><br>i'm usually pretty quiet at first, but i open up once i get to know people. i use ai tools when they make sense, mostly to speed up workflows or get a first draft going. i still write, understand and review my own code. ai is a tool, not a replacement for knowing what i'm doing.<br><br>
+i build things with rust and typescript, usually small tools or services. sometimes i get curious about how something works and end up spending way too much time taking it apart.<br><br>when i'm not doing that, i'm probably playing something, watching anime or hanging around in some online community. lately that's been games like arma, war thunder, farming simulator and ets2.<br><br>i'm usually pretty quiet at first, but i open up once i get to know people. i use ai tools when they make sense, mostly to speed up workflows or get a first draft going. i still write, understand and review my own code.<br><br>
 <strong>things i'm working on:</strong><br>
 <a href="https://github.com/x0cc7/Clonecord"><strong>Clonecord</strong></a> - clone Discord servers from the client, as a Vencord plugin<br>
 <a href="https://github.com/x0cc7/Questcord"><strong>Questcord</strong></a> - automates Discord Quests with real-time progress tracking<br>
