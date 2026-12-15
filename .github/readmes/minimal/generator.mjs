@@ -125,7 +125,7 @@ ${contactBadges}
   if (bio || projectLines) {
     // A blank line would end the raw HTML block, so breaks must be explicit <br>.
     const inline = bio.replace(/\n{2,}/g, '<br><br>').replace(/\n/g, ' ');
-    const inner = [inline, projectLines && `<strong>i'm currently working on:</strong><br>\n${projectLines}`]
+    const inner = [inline, projectLines && `<strong>things i'm working on:</strong><br>\n${projectLines}`]
       .filter(Boolean)
       .join('<br><br>\n');
     parts.push(`<p align="center">
