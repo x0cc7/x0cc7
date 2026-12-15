@@ -10,7 +10,7 @@
 <h1 align="center">hey! i'm C. C., a software engineer 👋</h1>
 <br>
 <p align="center">
-rust and typescript, mostly small tools and services. self-taught, learning by building.<br><br>anime, games, online communities, bug hunting. usually a side project running.<br><br>i like owning my stuff. no paywalls, no artificial limits.<br><br>
+i'm C. C. i write rust and typescript, mostly small tools and services.<br><br>i like taking things apart to see how they work, especially when they weren't meant to be taken apart. that's where a lot of my time online goes.<br><br>outside of that: anime, games, and whatever community the wind carries me to. arma, war thunder, farming sim, ets2, and a fire station browser game.<br><br>i don't say much, but i'm friendly. i use ai tools when they help and i don't pretend otherwise. if you want to know more, talk to me.<br><br>
 <strong>i'm currently working on:</strong><br>
 <a href="https://github.com/x0cc7/Clonecord"><strong>Clonecord</strong></a> - clone Discord servers from the client, as a Vencord plugin<br>
 <a href="https://github.com/x0cc7/Questcord"><strong>Questcord</strong></a> - automates Discord Quests with real-time progress tracking<br>

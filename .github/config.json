@@ -5,15 +5,15 @@
     "displayName": "C. C.",
     "location": "",
     "website": "https://x0cc7.dpdns.org",
-    "bio": "rust and typescript, small tools, anime, games, bug hunting.",
+    "bio": "rust and typescript, reverse engineering, anime and games.",
     "accent": "#000000",
     "whoami": {
       "displayName": "C. C.",
       "role": "software engineer",
-      "roleDescription": "rust and typescript, mostly small tools and services. self-taught, learning by building.",
-      "intro": "anime, games, online communities, bug hunting. usually a side project running.",
-      "experience": "i like owning my stuff. no paywalls, no artificial limits.",
-      "alsoGoodAt": ""
+      "roleDescription": "i'm C. C. i write rust and typescript, mostly small tools and services.",
+      "intro": "i like taking things apart to see how they work, especially when they weren't meant to be taken apart. that's where a lot of my time online goes.",
+      "experience": "outside of that: anime, games, and whatever community the wind carries me to. arma, war thunder, farming sim, ets2, and a fire station browser game.",
+      "alsoGoodAt": "i don't say much, but i'm friendly. i use ai tools when they help and i don't pretend otherwise. if you want to know more, talk to me."
     },
     "projects": [
       {
