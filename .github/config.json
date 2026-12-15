@@ -5,15 +5,15 @@
     "displayName": "C. C.",
     "location": "",
     "website": "https://x0cc7.dpdns.org",
-    "bio": "small tools, rust and typescript, learning by shipping.",
+    "bio": "self-taught, rust and typescript, anime and games, learning by shipping.",
     "accent": "#000000",
     "whoami": {
       "displayName": "C. C.",
       "role": "software engineer",
-      "roleDescription": "i'm self-taught, and most of what i know came from wanting something, building it, and living with the mess until it worked.",
-      "intro": "rust is where i feel most at home right now, with typescript when there's a frontend to build. a typical project is a small rust service, a postgres database and a thin ui on top, but the stack matters less to me than whether the thing stays readable and easy to understand. i like tools that do one job, dependencies that earn their place, and code i can still follow after i've moved on.",
-      "experience": "lately i've been more curious about the lower layers: systems programming, backend architecture, developer tooling, networking. not tied to one language. that keeps changing, which is part of why i like it.",
-      "alsoGoodAt": ""
+      "roleDescription": "i'm self-taught. most of what i know came from wanting something, building it, and fixing whatever broke.",
+      "intro": "i care a lot about owning my own things: understanding how they work, making my own decisions, not depending on someone else's choices more than necessary. that's a big part of why i write software. i'd rather build something myself, even if it takes longer, than accept a solution that doesn't make sense to me.",
+      "experience": "rust is where i feel at home right now, typescript when there's a frontend. small tools, few dependencies, code i can still read later. outside of code it's anime, games, online communities and bug hunting, plus a general dislike for paywalls and artificial limits.",
+      "alsoGoodAt": "i don't need everything i do to be useful. some of it is just because it caught my attention, and that's fine."
     },
     "projects": [
       {
