@@ -4,7 +4,7 @@
   "profile": {
     "displayName": "C. C.",
     "location": "",
-    "website": "https://x0cc7.dpdns.org",
+    "website": "https://zpt0.dpdns.org",
     "bio": "rust and typescript, reverse engineering, anime and games.",
     "accent": "#000000",
     "whoami": {
@@ -60,18 +60,15 @@
       }
     ],
     "stackIcons": {
-      "languages": "rust,ts,bash",
-      "frameworks": "postgres,sqlite,redis,linux,docker,git,github,react,vite"
+      "languages": "rust,ts",
+      "frameworks": "postgres,linux,docker"
     },
     "techBadges": [
       { "name": "Rust", "color": "000000", "logo": "rust" },
       { "name": "TypeScript", "color": "000000", "logo": "typescript" },
       { "name": "PostgreSQL", "color": "000000", "logo": "postgresql" },
-      { "name": "SQLite", "color": "000000", "logo": "sqlite" },
-      { "name": "Redis", "color": "000000", "logo": "redis" },
       { "name": "Linux", "color": "000000", "logo": "linux" },
-      { "name": "Docker", "color": "000000", "logo": "docker" },
-      { "name": "Git", "color": "000000", "logo": "git" }
+      { "name": "Docker", "color": "000000", "logo": "docker" }
     ],
     "links": [
       { "label": "github", "url": "https://github.com/x0cc7", "color": "000000", "logo": "github" },

@@ -1,10 +1,8 @@
 name: Generate Metrics
 
 on:
-  schedule:
-    # Offset from the profile generator (17 * * * *) so the two workflows never
-    # race for the same branch head. README.md is owned by readme-aura.yml.
-    - cron: '42 * * * *'
+  # Manual only: README.md is owned by readme-aura.yml. Run this when you
+  # actually want a METRICS.md, not on a schedule.
   workflow_dispatch:
 
 permissions:
