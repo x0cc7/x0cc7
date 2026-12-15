@@ -45,5 +45,5 @@ jobs:
           plugin_activity: true
           plugin_introduction: true
 
-          plugin_repositories_featured: "logscan,ledger-api,ledger-web"
+          plugin_repositories_featured: "Clonecord,Questcord,DC-Lyra"
           plugin_introduction_title: "About me"

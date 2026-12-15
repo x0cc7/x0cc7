@@ -17,36 +17,46 @@
     },
     "projects": [
       {
-        "name": "logscan",
-        "repository": "logscan",
-        "tagline": "searches big nginx logs without loading the whole file - parallel line scan, basic query syntax, JSON output"
+        "name": "Clonecord",
+        "repository": "Clonecord",
+        "tagline": "a Vencord plugin that lets you clone Discord servers"
       },
       {
-        "name": "ledger-api",
-        "repository": "ledger-api",
-        "tagline": "a small Rust backend: Axum, Postgres via sqlx, migrations, tracing, integration tests, Dockerfile"
+        "name": "Questcord",
+        "repository": "Questcord",
+        "tagline": "a Vencord plugin that automates Discord Quests with real-time progress tracking"
       },
       {
-        "name": "ledger-web",
-        "repository": "ledger-web",
-        "tagline": "the thin TypeScript frontend for ledger-api - React + Vite, types generated from the OpenAPI spec, no state library"
+        "name": "DC-Lyra",
+        "repository": "DC-Lyra",
+        "tagline": "a modular Discord music bot with Lavalink audio, custom playlists and dynamic filters"
+      },
+      {
+        "name": "Git2Page",
+        "repository": "Git2Page",
+        "tagline": "create and publish a dynamic portfolio by just providing your GitHub username"
+      },
+      {
+        "name": "COSTUM-BIO-PAGE-zpt0",
+        "repository": "COSTUM-BIO-PAGE-zpt0",
+        "tagline": "a static bio page in the guns.lol style, zero dependencies"
       }
     ],
     "focusProjects": [
       {
-        "name": "logscan",
-        "url": "https://github.com/x0cc7/logscan",
-        "tagline": "searches big nginx logs without loading the whole file - parallel line scan, basic query syntax, JSON output"
+        "name": "Clonecord",
+        "url": "https://github.com/x0cc7/Clonecord",
+        "tagline": "clone Discord servers from the client, as a Vencord plugin"
       },
       {
-        "name": "ledger-api",
-        "url": "https://github.com/x0cc7/ledger-api",
-        "tagline": "a small Rust backend: Axum, Postgres via sqlx, migrations, tracing, integration tests, Dockerfile"
+        "name": "Questcord",
+        "url": "https://github.com/x0cc7/Questcord",
+        "tagline": "automates Discord Quests with real-time progress tracking"
       },
       {
-        "name": "ledger-web",
-        "url": "https://github.com/x0cc7/ledger-web",
-        "tagline": "the thin TypeScript frontend for ledger-api - React + Vite, types generated from the OpenAPI spec, no state library"
+        "name": "DC-Lyra",
+        "url": "https://github.com/x0cc7/DC-Lyra",
+        "tagline": "a modular Discord music bot with Lavalink audio, custom playlists and dynamic filters"
       }
     ],
     "stackIcons": {
@@ -93,7 +103,7 @@
       "threshold": 0
     },
     "repositories": {
-      "featured": ["logscan", "ledger-api", "ledger-web"],
+      "featured": ["Clonecord", "Questcord", "DC-Lyra"],
       "order": "stars"
     },
     "introduction": {

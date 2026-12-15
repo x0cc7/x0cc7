@@ -12,9 +12,9 @@
 <p align="center">
 Software engineer. Most of my work is Rust for backend and CLI tools, with TypeScript on the frontend.<br><br>Day to day that means Axum services, Postgres through sqlx, a bit of Redis, and enough Linux, Docker and CI to get things deployed. Frontend stays thin: React and Vite, types generated from the OpenAPI spec, no state library unless it earns one.<br><br>Self-taught, still learning by shipping.<br><br>I like small tools that do one thing well - if a dependency does not earn its place, it gets cut.<br><br>
 <strong>I'm currently working on:</strong><br>
-<a href="https://github.com/x0cc7/logscan"><strong>logscan</strong></a> - searches big nginx logs without loading the whole file - parallel line scan, basic query syntax, JSON output<br>
-<a href="https://github.com/x0cc7/ledger-api"><strong>ledger-api</strong></a> - a small Rust backend: Axum, Postgres via sqlx, migrations, tracing, integration tests, Dockerfile<br>
-<a href="https://github.com/x0cc7/ledger-web"><strong>ledger-web</strong></a> - the thin TypeScript frontend for ledger-api - React + Vite, types generated from the OpenAPI spec, no state library
+<a href="https://github.com/x0cc7/Clonecord"><strong>Clonecord</strong></a> - clone Discord servers from the client, as a Vencord plugin<br>
+<a href="https://github.com/x0cc7/Questcord"><strong>Questcord</strong></a> - automates Discord Quests with real-time progress tracking<br>
+<a href="https://github.com/x0cc7/DC-Lyra"><strong>DC-Lyra</strong></a> - a modular Discord music bot with Lavalink audio, custom playlists and dynamic filters
 </p>
 <br>
 <h3 align="center">Tech Stack</h3>
