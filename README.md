@@ -10,7 +10,7 @@
 <h1 align="center">hey! i'm C. C., a software engineer 👋</h1>
 <br>
 <p align="center">
-i write rust and typescript, mostly small tools and services. self-taught, still learning by building things and fixing what i break.<br><br>i like small tools, few dependencies and code i can still read later. outside of code: anime, games, online communities, the people behind the stuff i enjoy, and bug hunting, mostly the white/red hat kind. there's usually a side project running, and not all of them are useful.<br><br>i don't like paywalls or artificial limits. if you paid for it, it should be yours. open source matters to me, though not blindly. i'd rather build something myself than depend on something i don't understand, even if it takes longer.<br><br>i'm a grown man, but i don't think you ever have to leave the fun behind. i like working with people who actually care about what they're doing.<br><br>
+rust and typescript, mostly small tools and services. self-taught, learning by building.<br><br>anime, games, online communities, bug hunting. usually a side project running.<br><br>i like owning my stuff. no paywalls, no artificial limits.<br><br>
 <strong>i'm currently working on:</strong><br>
 <a href="https://github.com/x0cc7/Clonecord"><strong>Clonecord</strong></a> - clone Discord servers from the client, as a Vencord plugin<br>
 <a href="https://github.com/x0cc7/Questcord"><strong>Questcord</strong></a> - automates Discord Quests with real-time progress tracking<br>
