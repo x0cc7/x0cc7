@@ -5,15 +5,15 @@
     "displayName": "C. C.",
     "location": "",
     "website": "https://x0cc7.dpdns.org",
-    "bio": "self-taught, rust and typescript, anime and games, learning by shipping.",
+    "bio": "rust and typescript, small tools, anime, games, bug hunting.",
     "accent": "#000000",
     "whoami": {
       "displayName": "C. C.",
       "role": "software engineer",
-      "roleDescription": "i'm self-taught. most of what i know came from wanting something, building it, and fixing whatever broke.",
-      "intro": "i care a lot about owning my own things: understanding how they work, making my own decisions, not depending on someone else's choices more than necessary. that's a big part of why i write software. i'd rather build something myself, even if it takes longer, than accept a solution that doesn't make sense to me.",
-      "experience": "rust is where i feel at home right now, typescript when there's a frontend. small tools, few dependencies, code i can still read later. outside of code it's anime, games, online communities and bug hunting, plus a general dislike for paywalls and artificial limits.",
-      "alsoGoodAt": "i don't need everything i do to be useful. some of it is just because it caught my attention, and that's fine."
+      "roleDescription": "rust and typescript are my main languages. i build small tools and services, usually whatever i'm curious about at the time.",
+      "intro": "self-taught, still learning by breaking things and fixing them. i keep projects small: fewer dependencies, less magic, code i can still read a year later.",
+      "experience": "outside of code: anime, games, online communities and bug hunting. not a fan of paywalls or artificial limits. if you paid for it, it should be yours.",
+      "alsoGoodAt": "i'd rather build something myself than depend on something i don't understand, even if it takes longer. there's usually a side project running."
     },
     "projects": [
       {
