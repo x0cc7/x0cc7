@@ -52,8 +52,8 @@ export async function generate(ctx) {
   const role = clean(who.role);
 
   const greeting = role
-    ? `Hey! I'm ${displayName}, a ${role} 👋`
-    : `Hey! I'm ${displayName} 👋`;
+    ? `hey! i'm ${displayName}, a ${role} 👋`
+    : `hey! i'm ${displayName} 👋`;
 
   const bio = paragraphs([who.roleDescription, who.intro, who.experience, who.alsoGoodAt]);
 
@@ -79,12 +79,12 @@ export async function generate(ctx) {
 
   const icons = skillIconList(profile.stackIcons);
   const techStack = stackBadges
-    ? `<h3 align="center">Tech Stack</h3>
+    ? `<h3 align="center">tech stack</h3>
 <div align="center">
 ${stackBadges}
 </div>`
     : icons.length
-      ? `<h3 align="center">Tech Stack</h3>
+      ? `<h3 align="center">tech stack</h3>
 <div align="center">
 <img src="https://skillicons.dev/icons?i=${icons.join(',')}" height="60" />
 </div>`
@@ -103,7 +103,7 @@ ${stackBadges}
     .join('\n');
 
   const contact = contactBadges
-    ? `<h3 align="center">Contact</h3>
+    ? `<h3 align="center">contact</h3>
 <div align="center">
 ${contactBadges}
 </div>`
@@ -125,7 +125,7 @@ ${contactBadges}
   if (bio || projectLines) {
     // A blank line would end the raw HTML block, so breaks must be explicit <br>.
     const inline = bio.replace(/\n{2,}/g, '<br><br>').replace(/\n/g, ' ');
-    const inner = [inline, projectLines && `<strong>I'm currently working on:</strong><br>\n${projectLines}`]
+    const inner = [inline, projectLines && `<strong>i'm currently working on:</strong><br>\n${projectLines}`]
       .filter(Boolean)
       .join('<br><br>\n');
     parts.push(`<p align="center">
