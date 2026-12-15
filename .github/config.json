@@ -2,82 +2,105 @@
   "activeDesign": "minimal",
   "allowedDesigns": ["minimal", "cyberpunk-aura", "dashboard-pro"],
   "profile": {
-    "displayName": "zpt0",
+    "displayName": "C. C.",
     "location": "",
-    "website": "https://zpt0.dpdns.org",
-    "bio": "",
+    "website": "https://x0cc7.dpdns.org",
+    "bio": "Software engineer - Rust for backend and CLI work, TypeScript when there is a frontend.",
     "accent": "#000000",
     "whoami": {
-      "displayName": "zpt0",
-      "role": "Fullstack Developer",
-      "roleDescription": "I build whatever I feel like building - no niche, no roadmap.",
-      "intro": "Most of it ends up in TypeScript. Discord bots and client plugins are what I touch the most, but a project only has to sound fun to get started - sometimes a small static page, sometimes a tool only I will ever use.\n\nNo stack by default: a framework, a build step or a dependency has to earn its place.",
-      "whatIdo": "whatever the current idea is. TypeScript when it pays off, vanilla JS when it doesn't, and a build step only if the project actually needs one.",
-      "experience": "self-taught and learning by shipping - everything here started as something I wanted for myself.",
-      "alsoGoodAt": "sometimes it is complete nonsense nobody needs. I build it anyway, because I felt like it."
+      "displayName": "C. C.",
+      "role": "Software Engineer",
+      "roleDescription": "Software engineer. Most of my work is Rust for backend and CLI tools, with TypeScript on the frontend.",
+      "intro": "Day to day that means Axum services, Postgres through sqlx, a bit of Redis, and enough Linux, Docker and CI to get things deployed. Frontend stays thin: React and Vite, types generated from the OpenAPI spec, no state library unless it earns one.",
+      "experience": "Self-taught, still learning by shipping.",
+      "alsoGoodAt": "I like small tools that do one thing well - if a dependency does not earn its place, it gets cut."
     },
     "projects": [
       {
-        "name": "Clonecord",
-        "repository": "Clonecord",
-        "tagline": "a Vencord plugin that lets you clone Discord servers"
+        "name": "logscan",
+        "repository": "logscan",
+        "tagline": "searches big nginx logs without loading the whole file - parallel line scan, basic query syntax, JSON output"
       },
       {
-        "name": "Questcord",
-        "repository": "Questcord",
-        "tagline": "a Vencord plugin that automates Discord Quests with real-time progress tracking"
+        "name": "ledger-api",
+        "repository": "ledger-api",
+        "tagline": "a small Rust backend: Axum, Postgres via sqlx, migrations, tracing, integration tests, Dockerfile"
       },
       {
-        "name": "DC-Lyra",
-        "repository": "DC-Lyra",
-        "tagline": "a modular Discord music bot with Lavalink audio, custom playlists and dynamic filters"
-      },
-      {
-        "name": "Git2Page",
-        "repository": "Git2Page",
-        "tagline": "create and publish a dynamic portfolio by just providing your GitHub username"
-      },
-      {
-        "name": "COSTUM-BIO-PAGE-zpt0",
-        "repository": "COSTUM-BIO-PAGE-zpt0",
-        "tagline": "a static bio page in the guns.lol style, zero dependencies"
+        "name": "ledger-web",
+        "repository": "ledger-web",
+        "tagline": "the thin TypeScript frontend for ledger-api - React + Vite, types generated from the OpenAPI spec, no state library"
       }
     ],
     "focusProjects": [
       {
-        "name": "Clonecord",
-        "url": "https://github.com/zpt0/Clonecord",
-        "tagline": "clone Discord servers from the client, as a Vencord plugin"
+        "name": "logscan",
+        "url": "https://github.com/x0cc7/logscan",
+        "tagline": "searches big nginx logs without loading the whole file - parallel line scan, basic query syntax, JSON output"
       },
       {
-        "name": "Questcord",
-        "url": "https://github.com/zpt0/Questcord",
-        "tagline": "automates Discord Quests with real-time progress tracking"
+        "name": "ledger-api",
+        "url": "https://github.com/x0cc7/ledger-api",
+        "tagline": "a small Rust backend: Axum, Postgres via sqlx, migrations, tracing, integration tests, Dockerfile"
       },
       {
-        "name": "Git2Page",
-        "url": "https://github.com/zpt0/Git2Page",
-        "tagline": "turns a GitHub username into a published portfolio page"
+        "name": "ledger-web",
+        "url": "https://github.com/x0cc7/ledger-web",
+        "tagline": "the thin TypeScript frontend for ledger-api - React + Vite, types generated from the OpenAPI spec, no state library"
       }
     ],
     "stackIcons": {
-      "languages": "ts,js,html,css",
-      "frameworks": "nodejs,discordjs,git,github"
+      "languages": "rust,ts,bash",
+      "frameworks": "postgres,sqlite,redis,linux,docker,git,github,react,vite"
     },
     "techBadges": [
+      { "name": "Rust", "color": "000000", "logo": "rust" },
       { "name": "TypeScript", "color": "000000", "logo": "typescript" },
-      { "name": "JavaScript", "color": "000000", "logo": "javascript" },
-      { "name": "Node.js", "color": "000000", "logo": "nodedotjs" },
-      { "name": "discord.js", "color": "000000", "logo": "discorddotjs" },
-      { "name": "HTML", "color": "000000", "logo": "html5" },
-      { "name": "CSS", "color": "000000", "logo": "css3" },
-      { "name": "Git", "color": "000000", "logo": "git" },
-      { "name": "GitHub", "color": "000000", "logo": "github" }
+      { "name": "PostgreSQL", "color": "000000", "logo": "postgresql" },
+      { "name": "SQLite", "color": "000000", "logo": "sqlite" },
+      { "name": "Redis", "color": "000000", "logo": "redis" },
+      { "name": "Linux", "color": "000000", "logo": "linux" },
+      { "name": "Docker", "color": "000000", "logo": "docker" },
+      { "name": "Git", "color": "000000", "logo": "git" }
     ],
     "links": [
-      { "label": "github", "url": "https://github.com/zpt0", "color": "000000", "logo": "github" },
-      { "label": "discord", "url": "https://discord.gg/MKU8zvHBBJ", "color": "000000", "logo": "discord" },
+      { "label": "github", "url": "https://github.com/x0cc7", "color": "000000", "logo": "github" },
+      { "label": "gitlab", "url": "https://gitlab.com/x0cc7", "color": "000000", "logo": "gitlab" },
+      { "label": "discord", "url": "https://discord.gg/z6EAqeK48p", "color": "000000", "logo": "discord" },
       { "label": "zpt0.connect@outlook.com", "url": "mailto:zpt0.connect@outlook.com", "color": "000000", "logo": "gmail" }
     ]
+  },
+  "metrics": {
+    "note": "Konfiguration für lowlighter/metrics (https://github.com/lowlighter/metrics). Dein bestehendes Design-System (activeDesign / loader) bleibt unangetastet – dies ist die Konfiguration für den separaten Metrics-Readme. Das Token wird bewusst NICHT hier gespeichert, sondern im Workflow über ${{ secrets.METRICS_TOKEN }} (Classic PAT mit public_repo) geladen.",
+    "user": "x0cc7",
+    "output": "markdown",
+    "filename": "METRICS.md",
+    "optimize": "svgo",
+    "verify": true,
+    "plugins": {
+      "isocalendar": true,
+      "languages": true,
+      "stargazers": true,
+      "lines": true,
+      "habits": true,
+      "achievements": true,
+      "repositories": true,
+      "activity": true,
+      "introduction": true
+    },
+    "languages": {
+      "limit": 8,
+      "threshold": 0
+    },
+    "repositories": {
+      "featured": ["logscan", "ledger-api", "ledger-web"],
+      "order": "stars"
+    },
+    "introduction": {
+      "title": "About me"
+    },
+    "theme": {
+      "accent": "#000000"
+    }
   }
 }

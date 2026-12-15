@@ -48,7 +48,7 @@ export function buildContext(cfg) {
 
   return {
     config: cfg,
-    user: process.env.GITHUB_USER || 'zpt0',
+    user: process.env.GITHUB_USER || 'x0cc7',
     token: process.env.GITHUB_TOKEN || undefined,
     paths: {
       pluginDir,
@@ -57,8 +57,8 @@ export function buildContext(cfg) {
       repoRoot: REPO_ROOT,
     },
     repo: {
-      owner: cfg.repoOwner || process.env.GITHUB_OWNER || 'zpt0',
-      name: cfg.repoName || process.env.GITHUB_REPO || 'zpt0',
+      owner: cfg.repoOwner || process.env.GITHUB_OWNER || 'x0cc7',
+      name: cfg.repoName || process.env.GITHUB_REPO || 'x0cc7',
     },
   };
 }

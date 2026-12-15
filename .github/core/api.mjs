@@ -8,7 +8,7 @@ export async function gql(token, query, variables) {
     headers: {
       Authorization: `bearer ${token}`,
       'Content-Type': 'application/json',
-      'User-Agent': 'zpt0-readme',
+      'User-Agent': 'x0cc7-readme',
     },
     body: JSON.stringify({ query, variables }),
   });
@@ -97,13 +97,13 @@ export function mockData() {
     }
     weeks.push({ contributionDays: days });
   }
-  // Tokenless preview: the real public repos of @zpt0 (counts live, calendar random).
+  // Tokenless preview: the real public repos of @x0cc7 (counts live, calendar random).
   const mockRepos = [
-    { name: 'Clonecord', description: 'A simple tool to clone Discord servers.', stargazers: 4, forks: 2, primaryLanguage: { name: 'TypeScript', color: '#3178c6' }, fork: false, url: 'https://github.com/zpt0/Clonecord' },
-    { name: 'Questcord', description: 'A Vencord plugin that automates Discord Quests with real-time progress tracking.', stargazers: 3, forks: 1, primaryLanguage: { name: 'TypeScript', color: '#3178c6' }, fork: false, url: 'https://github.com/zpt0/Questcord' },
-    { name: 'DC-Lyra', description: 'A modern, modular Discord music bot with high-quality Lavalink audio and custom playlists.', stargazers: 2, forks: 2, primaryLanguage: { name: 'TypeScript', color: '#3178c6' }, fork: false, url: 'https://github.com/zpt0/DC-Lyra' },
-    { name: 'Git2Page', description: 'Create and publish a dynamic portfolio by just providing your GitHub username.', stargazers: 1, forks: 0, primaryLanguage: { name: 'TypeScript', color: '#3178c6' }, fork: false, url: 'https://github.com/zpt0/Git2Page' },
-    { name: 'COSTUM-BIO-PAGE-zpt0', description: 'A static bio page in the guns.lol style, zero dependencies.', stargazers: 1, forks: 0, primaryLanguage: { name: 'JavaScript', color: '#f1e05a' }, fork: false, url: 'https://github.com/zpt0/COSTUM-BIO-PAGE-zpt0' },
+    { name: 'Clonecord', description: 'A simple tool to clone Discord servers.', stargazers: 4, forks: 2, primaryLanguage: { name: 'TypeScript', color: '#3178c6' }, fork: false, url: 'https://github.com/x0cc7/Clonecord' },
+    { name: 'Questcord', description: 'A Vencord plugin that automates Discord Quests with real-time progress tracking.', stargazers: 3, forks: 1, primaryLanguage: { name: 'TypeScript', color: '#3178c6' }, fork: false, url: 'https://github.com/x0cc7/Questcord' },
+    { name: 'DC-Lyra', description: 'A modern, modular Discord music bot with high-quality Lavalink audio and custom playlists.', stargazers: 2, forks: 2, primaryLanguage: { name: 'TypeScript', color: '#3178c6' }, fork: false, url: 'https://github.com/x0cc7/DC-Lyra' },
+    { name: 'Git2Page', description: 'Create and publish a dynamic portfolio by just providing your GitHub username.', stargazers: 1, forks: 0, primaryLanguage: { name: 'TypeScript', color: '#3178c6' }, fork: false, url: 'https://github.com/x0cc7/Git2Page' },
+    { name: 'COSTUM-BIO-PAGE', description: 'A static bio page in the guns.lol style, zero dependencies.', stargazers: 1, forks: 0, primaryLanguage: { name: 'JavaScript', color: '#f1e05a' }, fork: false, url: 'https://github.com/x0cc7/COSTUM-BIO-PAGE' },
   ];
   return {
     stats: { totalStars: 11, totalForks: 5, totalRepos: 7, totalCommits: contributions },

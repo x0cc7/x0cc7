@@ -26,7 +26,7 @@ jobs:
       - name: Run plugin loader
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          GITHUB_USER: zpt0
+          GITHUB_USER: x0cc7
         run: node .github/core/loader.mjs
 
       # Commits created through createCommitOnBranch are signed by GitHub and
