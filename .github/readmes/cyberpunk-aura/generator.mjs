@@ -14,9 +14,39 @@ function hexToRgb(hex) {
   return `${parseInt(h.substring(0, 2), 16)},${parseInt(h.substring(2, 4), 16)},${parseInt(h.substring(4, 6), 16)}`;
 }
 
-function generateSVG(data) {
+function escapeXml(text) {
+  return String(text ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+function wrapText(text, maxChars) {
+  const lines = [];
+  let line = '';
+  for (const word of String(text || '').split(/\s+/).filter(Boolean)) {
+    if (!line) line = word;
+    else if (line.length + 1 + word.length <= maxChars) line += ` ${word}`;
+    else { lines.push(line); line = word; }
+  }
+  if (line) lines.push(line);
+  return lines;
+}
+
+function generateSVG(data, profile = {}, user = '') {
+  const who = profile.whoami || {};
+  const name = who.displayName || profile.displayName || user;
+  const role = (who.role || '').toUpperCase();
+  const bioBlocks = [who.roleDescription, who.intro, who.experience, who.alsoGoodAt].filter(Boolean);
+  const bioLines = [];
+  bioBlocks.forEach((block, index) => {
+    if (index) bioLines.push('');
+    bioLines.push(...wrapText(block, 100));
+  });
+
   const W = 800;
   const heroH = 280;
+  const bioH = bioLines.length ? 44 + bioLines.length * 15 : 0;
   const techH = 70;
   const statsH = 110;
   const langH = 200;
@@ -24,8 +54,10 @@ function generateSVG(data) {
   const projH = 240;
   const footerH = 40;
   const gap = 14;
-  const totalH = heroH + techH + statsH + langH + calH + projH + footerH + gap * 6;
+  const sectionCount = bioH ? 7 : 6;
+  const totalH = heroH + bioH + techH + statsH + langH + calH + projH + footerH + gap * sectionCount;
   const font = `'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, sans-serif`;
+  const palette = ['#7ee7ff', '#e8c8ff', '#ff88cc', '#a0ffcc', '#ffcc66', '#88aaff', '#ff99aa', '#cc99ff'];
 
   let y = 0;
 
@@ -110,20 +142,35 @@ function generateSVG(data) {
       <circle class="g-dot" cx="60" cy="${cy-65}" r="2" fill="#7ee7ff"/>
       <circle class="g-dot" cx="740" cy="${cy+45}" r="2" fill="#e8c8ff" style="animation-delay:1.5s"/>
       <circle class="g-dot" cx="700" cy="${cy-50}" r="1.5" fill="#ff88cc" style="animation-delay:2.5s"/>
-      <text x="400" y="${cy-48}" text-anchor="middle" font-family="${font}" font-size="48" font-weight="900" fill="#ffffff" letter-spacing="20" filter="url(#glow)">C. C.</text>
-      <text x="400" y="${cy-8}" text-anchor="middle" font-family="${font}" font-size="11" fill="rgba(126,231,255,0.9)" letter-spacing="6" font-weight="700">SOFTWARE ENGINEER</text>
+      <text x="400" y="${cy-48}" text-anchor="middle" font-family="${font}" font-size="48" font-weight="900" fill="#ffffff" letter-spacing="20" filter="url(#glow)">${escapeXml(name)}</text>
+      <text x="400" y="${cy-8}" text-anchor="middle" font-family="${font}" font-size="11" fill="rgba(126,231,255,0.9)" letter-spacing="6" font-weight="700">${escapeXml(role)}</text>
       <line x1="260" y1="${cy+10}" x2="540" y2="${cy+10}" stroke="rgba(126,231,255,0.25)" stroke-width="1" filter="url(#glow)"/>
       <text x="400" y="${cy+35}" text-anchor="middle" font-family="${font}" font-size="10" fill="rgba(232,200,255,0.8)" letter-spacing="3" font-weight="600">${data.languages.slice(0, 4).map(l => l.name.toUpperCase()).join('  |  ')}</text>
       <text x="400" y="${cy+60}" text-anchor="middle" font-family="${font}" font-size="9.5" fill="rgba(126,231,255,0.6)" letter-spacing="2" font-weight="500">BUILDING CLEAN TOOLS  •  AUTOMATING WORKFLOWS  •  SHIPPING SMALL PROJECTS</text>
-      <text x="400" y="${cy+85}" text-anchor="middle" font-family="${font}" font-size="9" fill="rgba(100,100,140,0.5)" letter-spacing="1.5">github.com/x0cc7</text>
+      <text x="400" y="${cy+85}" text-anchor="middle" font-family="${font}" font-size="9" fill="rgba(100,100,140,0.5)" letter-spacing="1.5">github.com/${escapeXml(user)}</text>
     </g>`;
   })();
   y += heroH + gap;
 
+  const about = bioLines.length ? (() => {
+    const baseY = y;
+    const lines = bioLines.map((line, i) => line
+      ? `<text x="40" y="${baseY+44+i*15}" font-family="${font}" font-size="12" fill="rgba(210,210,235,0.85)" font-weight="400">${escapeXml(line)}</text>`
+      : '').join('\n');
+    return `
+    <g>
+      <line x1="28" y1="${baseY}" x2="772" y2="${baseY}" stroke="rgba(110,80,220,0.15)" stroke-width="0.8"/>
+      <text x="40" y="${baseY+22}" font-family="${font}" font-size="10" fill="rgba(126,231,255,0.85)" letter-spacing="4" font-weight="800">ABOUT</text>
+      ${lines}
+    </g>`;
+  })() : '';
+  y += bioH ? bioH + gap : 0;
+
   const techStack = (() => {
     const baseY = y;
-    const techs = data.languages.slice(0, 8).map(l => l.name);
-    const colors = data.languages.slice(0, 8).map(l => l.color);
+    const badgeNames = (profile.techBadges || []).map(b => b.name).filter(Boolean);
+    const techs = badgeNames.length ? badgeNames : data.languages.slice(0, 8).map(l => l.name);
+    const colors = badgeNames.length ? techs.map((_, i) => palette[i % palette.length]) : data.languages.slice(0, 8).map(l => l.color);
     let pills = '';
     let totalPillW = 0;
     const pillWidths = techs.map(t => t.length * 7.5 + 26);
@@ -134,7 +181,7 @@ function generateSVG(data) {
       pills += `
       <g>
         <rect x="${px}" y="${baseY+20}" width="${w}" height="26" rx="13" fill="rgba(15,12,28,0.85)" stroke="rgba(${hexToRgb(colors[i])},0.3)" stroke-width="1"/>
-        <text x="${px + w/2}" y="${baseY+38}" text-anchor="middle" font-family="${font}" font-size="11" font-weight="700" fill="${colors[i]}">${t}</text>
+        <text x="${px + w/2}" y="${baseY+38}" text-anchor="middle" font-family="${font}" font-size="11" font-weight="700" fill="${colors[i]}">${escapeXml(t)}</text>
       </g>`;
       px += w + 8;
     });
@@ -257,7 +304,10 @@ function generateSVG(data) {
 
   const projects = (() => {
     const baseY = y;
-    const projs = data.topProjects;
+    const focus = Array.isArray(profile.focusProjects) ? profile.focusProjects : [];
+    const projs = focus.length
+      ? focus.slice(0, 3).map(p => ({ name: p.name, desc: p.tagline, lang: null, stars: null, forks: null }))
+      : data.topProjects;
     const cardW = 230;
     const cardH = 180;
     const cardGap = 16;
@@ -271,7 +321,7 @@ function generateSVG(data) {
       const accent = cardColors[i % 3];
       const strokeRgb = hexToRgb(accent);
 
-      const desc = (p.desc || '').substring(0, 90);
+      const desc = (p.desc || p.description || '').substring(0, 120);
       const words = desc.split(' ');
       const lines = [];
       let currentLine = '';
@@ -284,26 +334,30 @@ function generateSVG(data) {
         }
       }
       if (currentLine) lines.push(currentLine.trim());
-      const descLines = lines.slice(0, 3);
+      const descLines = lines.slice(0, 4);
 
       let descSvg = '';
       descLines.forEach((line, li) => {
-        descSvg += `<text x="${cx+18}" y="${cy+54 + li*16}" font-family="${font}" font-size="10" fill="rgba(190,190,220,0.8)" font-weight="400">${line}</text>`;
+        descSvg += `<text x="${cx+18}" y="${cy+54 + li*16}" font-family="${font}" font-size="10" fill="rgba(190,190,220,0.8)" font-weight="400">${escapeXml(line)}</text>`;
       });
+
+      const lang = p.lang ? `
+        <g transform="translate(${cx+18}, ${cy+cardH-42})">
+          <circle cx="5" cy="5" r="5" fill="${accent}" opacity="0.9"/>
+          <text x="16" y="9" font-family="${font}" font-size="10" font-weight="700" fill="${accent}">${escapeXml(p.lang)}</text>
+        </g>` : '';
+      const counts = typeof p.stars === 'number' ? `
+        <g transform="translate(${cx+cardW-75}, ${cy+cardH-42})">
+          <text x="0" y="9" font-family="${font}" font-size="10" fill="rgba(200,200,230,0.5)" font-weight="600">★ ${p.stars}  ⑂ ${p.forks}</text>
+        </g>` : '';
 
       cards += `
       <g>
         <rect x="${cx}" y="${cy}" width="${cardW}" height="${cardH}" rx="16" fill="rgba(10,8,20,0.9)" stroke="rgba(${strokeRgb},0.25)" stroke-width="1.5"/>
-        <text x="${cx+18}" y="${cy+30}" font-family="${font}" font-size="15" font-weight="900" fill="#ffffff">${p.name}</text>
+        <text x="${cx+18}" y="${cy+30}" font-family="${font}" font-size="15" font-weight="900" fill="#ffffff">${escapeXml(p.name)}</text>
         ${descSvg}
         <line x1="${cx+18}" y1="${cy+cardH-56}" x2="${cx+cardW-18}" y2="${cy+cardH-56}" stroke="rgba(${strokeRgb},0.12)" stroke-width="0.6"/>
-        <g transform="translate(${cx+18}, ${cy+cardH-42})">
-          <circle cx="5" cy="5" r="5" fill="${accent}" opacity="0.9"/>
-          <text x="16" y="9" font-family="${font}" font-size="10" font-weight="700" fill="${accent}">${p.lang || 'N/A'}</text>
-        </g>
-        <g transform="translate(${cx+cardW-75}, ${cy+cardH-42})">
-          <text x="0" y="9" font-family="${font}" font-size="10" fill="rgba(200,200,230,0.5)" font-weight="600">★ ${p.stars}  ⑂ ${p.forks}</text>
-        </g>
+        ${lang}${counts}
       </g>`;
     });
 
@@ -325,12 +379,13 @@ function generateSVG(data) {
 <rect width="${W}" height="${totalH}" rx="24" fill="url(#grid)"/>
 ${particles}
 ${hero}
+${about}
 ${techStack}
 ${statsBlock}
 ${langs}
 ${calendar}
 ${projects}
-<text x="400" y="${totalH-16}" text-anchor="middle" font-family="${font}" font-size="8.5" fill="rgba(100,100,150,0.45)" font-weight="600" letter-spacing="2">x0cc7 • SOFTWARE ENGINEER • ${data.languages.slice(0, 4).map(l => l.name.toUpperCase()).join(' • ')}</text>
+<text x="400" y="${totalH-16}" text-anchor="middle" font-family="${font}" font-size="8.5" fill="rgba(100,100,150,0.45)" font-weight="600" letter-spacing="2">${escapeXml(name)} • ${escapeXml(role)} • ${data.languages.slice(0, 4).map(l => l.name.toUpperCase()).join(' • ')}</text>
 </svg>`;
 }
 
@@ -384,7 +439,7 @@ export async function generate(ctx) {
     data = mockData();
   }
 
-  const svg = generateSVG(data);
+  const svg = generateSVG(data, ctx.config.profile || {}, username);
 
   const outDir = ctx.paths.assetsDir;
   if (!existsSync(outDir)) mkdirSync(outDir, { recursive: true });
@@ -394,14 +449,35 @@ export async function generate(ctx) {
 
   const { repo } = ctx;
   const svgUrl = `https://raw.githubusercontent.com/${repo.owner}/${repo.name}/main/.github/readmes/${ctx.config.activeDesign}/assets/profile.svg`;
+  const profile = ctx.config.profile || {};
+  const accent = String(profile.accent || '#0e75b6').replace(/^#/, '');
+  const contactBadges = (profile.links || [])
+    .filter(l => l.url)
+    .map(l => {
+      const label = String(l.label || l.url).replace(/ /g, '%20');
+      const color = String(l.color || accent).replace(/^#/, '');
+      const logo = l.logo ? `&logo=${l.logo}&logoColor=white` : '';
+      return `<a href="${l.url}">
+<img src="https://img.shields.io/badge/${label}-${color}?style=for-the-badge${logo}" alt="${l.label || l.url}" />
+</a>`;
+    })
+    .join('\n');
+  const contact = contactBadges
+    ? `<h3 align="center">contact</h3>
+<div align="center">
+${contactBadges}
+</div>
+`
+    : '';
   const readme = `<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=${username}&label=Profile%20views&color=0e75b6&style=flat" alt="${username}" />
+  <img src="https://komarev.com/ghpvc/?username=${username}&label=Profile%20views&color=${accent}&style=flat" alt="${username}" />
 </p>
 
 <p align="center">
 <img src="${svgUrl}" alt="${username} Profile" />
 </p>
-`;
+
+${contact}`;
 
   return {
     assets: [{ path: 'profile.svg', content: svg }],
