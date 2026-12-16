@@ -1,6 +1,6 @@
 {
   "activeDesign": "minimal",
-  "allowedDesigns": ["minimal", "cyberpunk-aura", "dashboard-pro"],
+  "allowedDesigns": ["minimal", "cyberpunk-aura"],
   "profile": {
     "displayName": "C. C.",
     "location": "",
