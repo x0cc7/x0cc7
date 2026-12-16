@@ -37,8 +37,8 @@ i build things with rust and typescript, usually small tools or services. someti
 <a href="https://discord.gg/z6EAqeK48p">
 <img src="https://img.shields.io/badge/discord-000000?style=for-the-badge&logo=discord&logoColor=white" alt="discord" />
 </a>
-<a href="mailto:zpt0.connect@outlook.com">
-<img src="https://img.shields.io/badge/zpt0.connect@outlook.com-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="zpt0.connect@outlook.com" />
+<a href="mailto:x0cc7@proton.me">
+<img src="https://img.shields.io/badge/x0cc7@proton.me-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="x0cc7@proton.me" />
 </a>
 </div>
 <br>

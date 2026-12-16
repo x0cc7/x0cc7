@@ -4,7 +4,7 @@
   "profile": {
     "displayName": "C. C.",
     "location": "",
-    "website": "https://zpt0.dpdns.org",
+    "website": "https://x0cc7.github.io",
     "bio": "rust and typescript, reverse engineering, anime and games.",
     "accent": "#000000",
     "whoami": {
@@ -37,8 +37,8 @@
         "tagline": "create and publish a dynamic portfolio by just providing your GitHub username"
       },
       {
-        "name": "COSTUM-BIO-PAGE-zpt0",
-        "repository": "COSTUM-BIO-PAGE-zpt0",
+        "name": "personal site",
+        "repository": "x0cc7.github.io",
         "tagline": "a static bio page in the guns.lol style, zero dependencies"
       }
     ],
@@ -74,7 +74,7 @@
       { "label": "github", "url": "https://github.com/x0cc7", "color": "000000", "logo": "github" },
       { "label": "gitlab", "url": "https://gitlab.com/x0cc7", "color": "000000", "logo": "gitlab" },
       { "label": "discord", "url": "https://discord.gg/z6EAqeK48p", "color": "000000", "logo": "discord" },
-      { "label": "zpt0.connect@outlook.com", "url": "mailto:zpt0.connect@outlook.com", "color": "000000", "logo": "gmail" }
+      { "label": "x0cc7@proton.me", "url": "mailto:x0cc7@proton.me", "color": "000000", "logo": "gmail" }
     ]
   },
   "metrics": {
