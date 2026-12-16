@@ -22,6 +22,11 @@
         "tagline": "a Vencord plugin that lets you clone Discord servers"
       },
       {
+        "name": "Manycord",
+        "repository": "Manycord",
+        "tagline": "a Vencord plugin that removes Discord's 5-account switcher limit"
+      },
+      {
         "name": "Questcord",
         "repository": "Questcord",
         "tagline": "a Vencord plugin that automates Discord Quests with real-time progress tracking"
