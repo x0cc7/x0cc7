@@ -79,7 +79,7 @@
       { "label": "github", "url": "https://github.com/x0cc7", "color": "000000", "logo": "github" },
       { "label": "gitlab", "url": "https://gitlab.com/x0cc7", "color": "000000", "logo": "gitlab" },
       { "label": "discord", "url": "https://discord.gg/z6EAqeK48p", "color": "000000", "logo": "discord" },
-      { "label": "x0cc7@proton.me", "url": "mailto:x0cc7@proton.me", "color": "000000", "logo": "gmail" }
+      { "label": "contact@x0cc7.eu", "url": "mailto:contact@x0cc7.eu", "color": "000000", "logo": "gmail" }
     ]
   },
   "metrics": {
