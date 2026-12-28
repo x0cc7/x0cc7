@@ -43,5 +43,5 @@ jobs:
           plugin_activity: true
           plugin_introduction: true
 
-          plugin_repositories_featured: "Clonecord,Questcord,DC-Lyra"
+          plugin_repositories_featured: "Git2Page,Questcord-RS"
           plugin_introduction_title: "About me"

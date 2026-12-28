@@ -17,51 +17,26 @@
     },
     "projects": [
       {
-        "name": "Clonecord",
-        "repository": "Clonecord",
-        "tagline": "a Vencord plugin that lets you clone Discord servers"
-      },
-      {
-        "name": "Manycord",
-        "repository": "Manycord",
-        "tagline": "a Vencord plugin that removes Discord's 5-account switcher limit"
-      },
-      {
-        "name": "Questcord",
-        "repository": "Questcord",
-        "tagline": "a Vencord plugin that automates Discord Quests with real-time progress tracking"
-      },
-      {
-        "name": "DC-Lyra",
-        "repository": "DC-Lyra",
-        "tagline": "a modular Discord music bot with Lavalink audio, custom playlists and dynamic filters"
-      },
-      {
         "name": "Git2Page",
         "repository": "Git2Page",
         "tagline": "create and publish a dynamic portfolio by just providing your GitHub username"
       },
       {
-        "name": "personal site",
-        "repository": "x0cc7.github.io",
-        "tagline": "a static bio page in the guns.lol style, zero dependencies"
+        "name": "Questcord-RS",
+        "repository": "Questcord-RS",
+        "tagline": "automates Discord Quests with real-time progress tracking"
       }
     ],
     "focusProjects": [
       {
-        "name": "Clonecord",
-        "url": "https://github.com/x0cc7/Clonecord",
-        "tagline": "clone Discord servers from the client, as a Vencord plugin"
+        "name": "Git2Page",
+        "url": "https://github.com/x0cc7/Git2Page",
+        "tagline": "create and publish a dynamic portfolio by just providing your GitHub username"
       },
       {
-        "name": "Questcord",
-        "url": "https://github.com/x0cc7/Questcord",
+        "name": "Questcord-RS",
+        "url": "https://github.com/x0cc7/Questcord-RS",
         "tagline": "automates Discord Quests with real-time progress tracking"
-      },
-      {
-        "name": "DC-Lyra",
-        "url": "https://github.com/x0cc7/DC-Lyra",
-        "tagline": "a modular Discord music bot with Lavalink audio, custom playlists and dynamic filters"
       }
     ],
     "stackIcons": {
@@ -105,7 +80,7 @@
       "threshold": 0
     },
     "repositories": {
-      "featured": ["Clonecord", "Questcord", "DC-Lyra"],
+      "featured": ["Git2Page", "Questcord-RS"],
       "order": "stars"
     },
     "introduction": {
@@ -116,3 +91,5 @@
     }
   }
 }
+
+
